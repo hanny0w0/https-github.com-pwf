@@ -2,5 +2,5 @@
 
 class member
 {
-
+    public $name;
 }
